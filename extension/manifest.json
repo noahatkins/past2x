@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Past2x: custom speed for YouTube",
+  "name": "Past2x: Custom Speed for YouTube",
   "short_name": "Past2x",
-  "version": "1.0.0",
-  "description": "Go past 2x. Set any playback speed on YouTube with one simple slider.",
+  "version": "1.0.1",
+  "description": "YouTube charges for speeds past 2x. Past2x is free: set any speed up to 16x with one simple slider.",
   "homepage_url": "https://github.com/noahatkins/past2x",
   "minimum_chrome_version": "123",
   "permissions": ["storage"],
