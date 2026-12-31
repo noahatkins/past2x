@@ -1,0 +1,17 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the tag matches the manifest
+        run: test "v$(jq -r .version extension/manifest.json)" = "$GITHUB_REF_NAME"
+      - run: cd extension && zip -r ../past2x.zip .
+      - run: gh release create "$GITHUB_REF_NAME" past2x.zip --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

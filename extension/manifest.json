@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Past2x: custom speed for YouTube",
+  "short_name": "Past2x",
+  "version": "1.0.0",
+  "description": "Go past 2x. Set any playback speed on YouTube with one simple slider.",
+  "homepage_url": "https://github.com/noahatkins/past2x",
+  "minimum_chrome_version": "123",
+  "permissions": ["storage"],
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": {
+    "default_title": "Past2x",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png" }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.youtube.com/*", "https://*.youtube-nocookie.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
