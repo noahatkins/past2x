@@ -5,13 +5,13 @@ Copy each value into the matching field at https://chrome.google.com/webstore/de
 ## Package
 Upload `past2x.zip`. The name and summary come from the manifest:
 - Name: Past2x: Custom Speed for YouTube
-- Summary: YouTube charges for speeds past 2x. Past2x is free: set any speed up to 16x with one simple slider.
+- Summary: Set any YouTube playback speed up to 16x with one simple slider. Free and open source.
 
 ## Store listing
 
 **Description**
 
-YouTube stops at 2x unless you pay for Premium, and even Premium stops at 4x. Past2x lets you set any speed up to 16x, for free, with one simple slider.
+Watch YouTube at the speed that suits you. Past2x lets you set any speed up to 16x with one simple slider. It's free and open source.
 
 Drag to any speed from 0.25x to 16x, click a button, or type an exact speed. Past2x remembers your choice and uses it on every video until you change it.
 
