@@ -78,5 +78,8 @@ if (SUPPORT_URL) {
   $("support").hidden = $("support-note").hidden = false;
 }
 
+// The ID is the store ID once installed from the Chrome Web Store.
+$("review").href = `https://chromewebstore.google.com/detail/${chrome.runtime.id}/reviews`;
+
 $("version").textContent = chrome.runtime.getManifest().version;
 chrome.storage.local.get("speed").then((s) => show(s.speed || 1));

@@ -71,6 +71,9 @@ def main():
             assert popup.is_visible(link)
             assert popup.get_attribute(link, "href") == "https://ko-fi.com/noahatkins"
         print("ok support links")
+        ext_id = popup.evaluate("chrome.runtime.id")
+        assert popup.get_attribute("#review", "href") == f"https://chromewebstore.google.com/detail/{ext_id}/reviews"
+        print("ok review link")
         assert not errors, errors
         c.close()
 

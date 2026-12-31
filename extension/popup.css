@@ -59,6 +59,6 @@ footer p { margin: 0; padding-top: 2px; }
 h2 { margin: 0 0 3px; font-size: 14px; font-weight: 800; }
 #info p { margin: 0 0 9px; color: var(--quiet); }
 #info h2:not(:first-child), #support-note h2 { margin-top: 14px; }
-.links { display: flex; gap: 18px; }
+.links { display: flex; gap: 16px; font-size: 13px; }
 a { color: var(--text); font-weight: 700; text-underline-offset: 3px; }
 #info .fine { margin: 0; font-size: 12px; }
