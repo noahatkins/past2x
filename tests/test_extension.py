@@ -67,6 +67,10 @@ def main():
         yt.keyboard.press("]"); check("no extra shortcuts", 1.5)
         popup.click("#reset"); check("reset", 1)
         popup.click("#info-toggle"); assert popup.is_visible("#info"); print("ok info opens")
+        for link in ("#support", "#support-note a"):
+            assert popup.is_visible(link)
+            assert popup.get_attribute(link, "href") == "https://ko-fi.com/noahatkins"
+        print("ok support links")
         assert not errors, errors
         c.close()
 

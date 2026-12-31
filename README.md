@@ -22,6 +22,8 @@ It was pretty easy to make, so I'm giving it away. Hopefully it helps you get th
 
 Noah
 
+If it saves you some time, you can [buy me a coffee](https://ko-fi.com/noahatkins).
+
 ## Install from source
 
 1. Download this repository and unzip it.

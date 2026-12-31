@@ -1,5 +1,5 @@
 // Donation page. The support button stays hidden while this is empty.
-const SUPPORT_URL = "";
+const SUPPORT_URL = "https://ko-fi.com/noahatkins";
 
 const MIN = 0.25, MAX = 16;
 const $ = (id) => document.getElementById(id);
